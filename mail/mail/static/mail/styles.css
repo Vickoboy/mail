@@ -1,0 +1,139 @@
+/* ---------- General Page Layout ---------- */
+
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background-color: #f5f7fa;
+  margin: 0;
+  padding: 0;
+}
+
+h2, h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+/* ---------- Navigation Buttons ---------- */
+
+#buttons {
+  display: flex;
+  gap: 10px;
+  margin: 15px;
+}
+
+button, .btn {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease-in-out, transform 0.1s ease;
+}
+
+button:hover, .btn:hover {
+  background-color: #1565c0;
+  transform: scale(1.03);
+}
+
+button:active, .btn:active {
+  transform: scale(0.98);
+}
+
+/* ---------- Compose Form ---------- */
+
+#compose-view {
+  background-color: #ffffff;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#compose-form input,
+#compose-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0 12px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+#compose-form textarea {
+  min-height: 200px;
+  resize: vertical;
+}
+
+#compose-form input:focus,
+#compose-form textarea:focus {
+  outline: none;
+  border-color: #1976d2;
+  box-shadow: 0 0 4px #1976d2;
+}
+
+/* ---------- Mailbox View ---------- */
+
+#emails-view {
+  margin: 20px;
+}
+
+.email-summary {
+  background-color: #fff;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.email-summary:hover {
+  background-color: #e8f0fe;
+}
+
+.email-summary.unread {
+  background-color: #fff;
+}
+
+.email-summary.read {
+  background-color: #f1f3f4;
+}
+
+/* ---------- Single Email View ---------- */
+
+#single-email-view {
+  background-color: #fff;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+#single-email-view hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 10px 0;
+}
+
+.error {
+  color: #b71c1c;
+  background-color: #ffebee;
+  padding: 10px;
+  border-radius: 6px;
+  margin: 10px 0;
+}
+
+/* ---------- Utility ---------- */
+
+.btn {
+  background-color: #1976d2;
+}
+
+.btn:hover {
+  background-color: #1565c0;
+}
+
